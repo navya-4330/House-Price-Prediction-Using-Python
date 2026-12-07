@@ -1,2 +1,2 @@
 # House-Price-Prediction-Using-Python
-A machine learning project to predict house prices using Python and XGBoost.
+A Machine Learning project using Python and XGBoost to predict house prices, analyze feature importance, evaluate model performance, and forecast prices.
